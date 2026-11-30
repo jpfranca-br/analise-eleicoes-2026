@@ -8,6 +8,19 @@ dados oficiais do TSE de **todas as ~500 mil seções**, incluindo o **log de ca
 > são esperados por acaso e por fatores locais. O que importa é (1) se 2026 difere de 2022 e (2) se sinais
 > diferentes convergem nas mesmas seções e na mesma direção.
 
+## TL;DR
+
+- **O que é:** análise estatística, seção por seção, do 2º turno presidencial de 2026 com os dados oficiais do TSE (inclusive o log de cada urna), usando 2022 como linha de base. Um sinal estatístico é indício para verificação, não prova.
+- **Ver os resultados:** abra `saida/relatorio.html` (relatório final) e `saida/checagem.html`.
+- **Usar os dados sem rodar o pipeline:**
+  ```bash
+  git clone https://github.com/jpfranca-br/analise-eleicoes-2026.git && cd analise-eleicoes-2026
+  python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt   # Linux: .venv/bin/python
+  .venv/Scripts/python -I scripts/00_baixar_dados_processados.py --repo jpfranca-br/analise-eleicoes-2026
+  ```
+- **Refazer do zero:** rode `scripts/01` a `10` na ordem descrita em [Pipeline](#pipeline). São cerca de 363 GB de dados do TSE.
+- **Consultar sem baixar nada:** use o [servidor MCP](#servidor-mcp--acesso-compartilhado-aos-dados) com o Claude ou outro cliente MCP.
+
 ## Conteúdo
 
 | Pasta / arquivo | O que é |
